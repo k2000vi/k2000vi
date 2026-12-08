@@ -11,10 +11,10 @@ Géomaticien Data & IA basé en France.
 
 ## Projets publics
 
-| Dépôt | Description | CI |
-|---|---|---|
-| [terradata](https://github.com/k2000vi/terradata) | Plateforme data et IA locale sur Docker Compose. | [![CI terradata](https://github.com/k2000vi/terradata/actions/workflows/ci.yml/badge.svg)](https://github.com/k2000vi/terradata/actions/workflows/ci.yml) |
-| [kiro-local-rag](https://github.com/k2000vi/kiro-local-rag) | RAG hybride local et conteneurisé pour [Kiro v4.0](https://www.youtube.com/watch?v=68tfSHwHSkk) (by Renaud Dekode). | [![CI kiro-local-rag](https://github.com/k2000vi/kiro-local-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/k2000vi/kiro-local-rag/actions/workflows/ci.yml) |
+| Dépôt | Description |
+|---|---|
+| [terradata](https://github.com/k2000vi/terradata) | Plateforme data et IA locale sur Docker Compose. |
+| [kiro-local-rag](https://github.com/k2000vi/kiro-local-rag) | RAG hybride local et conteneurisé pour [Kiro v4.0](https://www.youtube.com/watch?v=68tfSHwHSkk) (by Renaud Dekode). |
 
 ## Stack technique
 
