@@ -15,6 +15,7 @@ Géomaticien Data & IA basé en France.
 |---|---|
 | [terradata](https://github.com/k2000vi/terradata) | Plateforme data et IA locale sur Docker Compose. |
 | [kiro-local-rag](https://github.com/k2000vi/kiro-local-rag) | RAG hybride local et conteneurisé pour [Kiro v4.0](https://www.youtube.com/watch?v=68tfSHwHSkk) (by Renaud Dekode). |
+| [pseudonymisateur-local](https://github.com/k2000vi/pseudonymisateur-local) | Application web et bureautique hors internet pour pseudonymiser des documents avant envoi vers une IA externe. |
 
 ## Stack technique
 
