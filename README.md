@@ -36,7 +36,6 @@ Géomaticien Data & IA basé en France.
 
 ![Prefect](https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Apache NiFi](https://img.shields.io/badge/Apache_NiFi-0e6b6b?style=for-the-badge&logo=apache&logoColor=white)
 ![Apache Superset](https://img.shields.io/badge/Superset-20A7C9?style=for-the-badge&logo=apachesuperset&logoColor=white)
 
 ### IA locale et MLOps
